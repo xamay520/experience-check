@@ -1,0 +1,11 @@
+{
+  "name": "experience-check",
+  "version": "1.0.0",
+  "description": "任务前后自动读写经验日志，防止重复犯错",
+  "triggers": ["新任务", "开始工作", "继续", "experience"],
+  "instructions": [
+    "每次接到新任务时，先读 ~/.workbuddy/EXPERIENCE.md，检查是否有相关经验",
+    "任务完成后，将新的经验（遇到的问题、有效的解决方案）追加到 EXPERIENCE.md",
+    "如果连续3次尝试同一操作失败，停下来告知用户并换方案"
+  ]
+}
